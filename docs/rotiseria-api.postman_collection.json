@@ -242,7 +242,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{ \"email\": \"admin@rotiseria.com\",\r\n  \"password\": \"TU_CONTRASEÑA\"\r\n}",
+          "raw": "{ \"email\": \"admin@rotiseria.com\",\r\n  \"password\": \"TU_CONTRASEÑACONTRASEÑA_DEL_ADMIN\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
