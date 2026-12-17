@@ -7,7 +7,14 @@ import { errorHandler, rutaNoEncontrada } from './middlewares/errorHandler';
 
 const app = express();
 
-app.use(cors());
+const origenesPermitidos: (string | RegExp)[] = (process.env.CORS_ORIGIN ?? 'http://localhost:5173')
+  .split(',')
+  .map((origen) => origen.trim());
+
+// Deploys de Preview del frontend en Vercel
+origenesPermitidos.push(/^https:\/\/rotiseria-front-[a-z0-9-]+-jib-944\.vercel\.app$/);
+
+app.use(cors({ origin: origenesPermitidos }));
 app.use(express.json());
 
 app.use(async (_req, _res, next) => {
