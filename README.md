@@ -11,12 +11,13 @@ Es el backend del trabajo final; el frontend está en [rotiseria-front](https://
 
 ## Tecnologías
 
-- **Node.js + Express 5** con **TypeScript** (modo `strict`)
+- **Node.js + Express 5** con **TypeScript 6** (modo `strict`)
 - **MongoDB Atlas** con **Mongoose**
 - **Joi** para validar los datos que llegan
 - **jsonwebtoken** para el login y **bcryptjs** para guardar la contraseña como hash
 - **cors** restringido al frontend
 - Despliegue en **Vercel**, con deploy automático desde `main` y Preview por pull request
+- **ESLint** con reglas para TypeScript
 
 ## Arquitectura
 
@@ -100,6 +101,7 @@ npm run dev           # http://localhost:3000/api/health
 | --- | --- |
 | `npm run dev` | Levanta la API y la reinicia al guardar |
 | `npm run typecheck` | Revisa los tipos de TypeScript |
+| `npm run lint` | Revisa el código con ESLint |
 | `npm run seed` | Borra y vuelve a cargar los datos de ejemplo |
 | `npm run crear-admin` | Crea el administrador con la contraseña hasheada |
 
